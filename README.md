@@ -5,6 +5,10 @@ A macOS menu bar button that fixes corrupted, fuzzy text on external monitors af
 ![platform: macOS 14+](https://img.shields.io/badge/platform-macOS%2014%2B-lightgrey)
 ![license: MIT](https://img.shields.io/badge/license-MIT-blue)
 
+<p align="center">
+  <img src="docs/menu.png" alt="The DisplayFix menu bar icon and its right-click menu: Fix Displays Now, Monitors, Auto-fix After Display Wake, Launch at Login, Quit" width="296">
+</p>
+
 ## The problem
 
 After an external monitor powers off and back on, text can come back with halos, smeared edges and colored fringes. macOS reports
