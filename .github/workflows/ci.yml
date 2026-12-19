@@ -1,0 +1,25 @@
+name: CI
+
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    name: Build
+    runs-on: macos-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build the app
+        run: ./build.sh
+      - name: Check the bundle
+        run: |
+          test -x DisplayFix.app/Contents/MacOS/DisplayFix
+          plutil -lint DisplayFix.app/Contents/Info.plist
+          codesign --verify --verbose DisplayFix.app
